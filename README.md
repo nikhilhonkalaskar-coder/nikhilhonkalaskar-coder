@@ -1,132 +1,194 @@
+<!--
+================================================================================
+  Nikhil Honkalaskar — Animated GitHub Profile README
+  Theme : Dark Neon   |   Language : English
+  Live data: stats/streak/pin cards pull your real GitHub numbers automatically.
+
+  >>> WANT YOUR OWN GIF? <<<
+  The hero animation at the top uses ./assets/coding.gif (a custom dark-neon
+  terminal-typing GIF). To use YOUR gif, do ONE of these:
+     1. Replace the file assets/coding.gif with your own (keep the same name), OR
+     2. Change the <img src="..."> below to a direct URL of your gif.
+  See SETUP.md for step-by-step deploy + swap instructions.
+================================================================================
+-->
+
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0B0713&height=190&section=header&text=NIKHIL%20HONKALASKAR&fontSize=38&fontColor=F5F3FF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER&descSize=15&descColor=C4B5FD&descAlignY=66"
-    width="100%"
-    alt="Nikhil Honkalaskar — Full-Stack Developer"
-  />
+<!-- ╔══ 1 · HERO GIF (animated terminal typing) ══╗ -->
+<img src="assets/coding.gif" width="560" alt="Nikhil Honkalaskar — animated coding terminal" />
 
-  <p>
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&height=35&lines=Designing+and+building+web+applications;Turning+ideas+into+reliable+software;Learning%2C+building%2C+and+improving+every+day"
-      alt="A short animated introduction"
-    />
-  </p>
+<br/>
 
-  <p>
-    <a href="https://github.com/nikhilhonkalaskar-coder?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore%20Projects-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Explore projects" />
-    </a>
-    <a href="https://github.com/nikhilhonkalaskar-coder">
-      <img src="https://img.shields.io/badge/GitHub-Profile-211A2E?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-  </p>
+<!-- ╔══ 2 · ANIMATED TYPING HEADER ══╗ -->
+<a href="https://github.com/nikhilhonkalaskar-coder" target="_blank">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=700&color=F7F7F7&center=true&vCenter=true&repeat=true&random=false&width=620&height=46&lines=Hi%2C+I%27m+Nikhil+Honkalaskar;Full-Stack+Developer;Java+%C2%B7+PHP+%C2%B7+Node.js+%C2%B7+Python;Building+SaaS+%26+AI+Tools" alt="Typing SVG" />
+</a>
+
+<!-- ╔══ 7 · PROFILE VIEWS (animated counter) ══╗ -->
+<img src="https://komarev.com/ghpvc/?username=nikhilhonkalaskar-coder&label=Profile%20Views&color=00f5ff&style=for-the-badge&label_color=0d0d18" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## 👋 About Me
 
-I'm **Nikhil Honkalaskar**, a developer focused on building practical web applications and exploring modern software technologies.
+I'm **Nikhil Honkalaskar** — a full-stack developer based in **Pune, India**, building SaaS products, AI tools, and real-world applications that people actually use day to day. My toolkit spans **Java, PHP, Node.js, and Python**, and I move comfortably across the whole stack: from React/TypeScript front-ends and REST APIs to AR visualization, payment verification systems, and real-time monitoring dashboards. I care about shipping things that work end-to-end, not just demos.
 
-I enjoy taking an idea from concept to implementation — understanding the problem, choosing the right tools, writing maintainable code, and continuously improving the result.
+Right now I'm building production features at **Tushar Bhumkar Institute Pvt Ltd**, where I ship tools like a WhatsApp Interakt link generator, a webhook-secured community access system, and a live employee screen-monitoring dashboard. When I'm not coding for work, I'm prototyping side projects that blend AI with everyday workflows — and documenting the process on my portfolio. I'm always happy to talk architecture, payments, or how to take an idea from a terminal prompt to a deployed product.
 
-- **Interests:** Full-stack development, SaaS products, AI-powered applications
-- **Languages:** Java, PHP, Python, JavaScript
-- **Approach:** Practical problem-solving, continuous learning, and thoughtful development
+<table>
+  <tr>
+    <td><b>🔭 Currently</b></td>
+    <td>Building SaaS products, AI tools & real-world applications</td>
+  </tr>
+  <tr>
+    <td><b>🌱 Stack</b></td>
+    <td>Java · PHP · Node.js · Python · React · TypeScript · Docker</td>
+  </tr>
+  <tr>
+    <td><b>📍 Location</b></td>
+    <td>Pune, India 🇮🇳</td>
+  </tr>
+  <tr>
+    <td><b>💼 Company</b></td>
+    <td>Tushar Bhumkar Institute Pvt Ltd</td>
+  </tr>
+  <tr>
+    <td><b>🌐 Portfolio</b></td>
+    <td><a href="https://code-with-nikhil.netlify.app/">code-with-nikhil.netlify.app</a></td>
+  </tr>
+  <tr>
+    <td><b>💬 Ask me about</b></td>
+    <td>Full-stack architecture, payment webhooks, AR & real-time systems</td>
+  </tr>
+  <tr>
+    <td><b>⚡ Fun fact</b></td>
+    <td>29 public repos and counting — most born from a real problem, not a tutorial.</td>
+  </tr>
+</table>
 
-## Technology
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Languages</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=java,php,python,js&theme=dark" alt="Java, PHP, Python, JavaScript" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Web & Backend</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,html,css&theme=dark" alt="Node.js, Express, HTML, CSS" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <strong>Developer Tools & Databases</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" alt="Git, GitHub, VS Code, MySQL" />
-      </td>
-    </tr>
-  </table>
+<!-- Stats card + top languages (radical theme = dark bg, neon pink/cyan/purple) -->
+<img src="https://github-readme-stats.vercel.app/api?username=nikhilhonkalaskar-coder&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=radical&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6&ring_color=00f5ff" height="170" alt="GitHub stats" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilhonkalaskar-coder&layout=compact&hide_border=true&theme=radical&bg_color=0d0d18&title_color=00f5ff&text_color=c8c8e6&icon_color=ff2bd6" height="170" alt="Top languages" />
+
+<br/><br/>
+
+<!-- Contribution streak (neon) -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nikhilhonkalaskar-coder&theme=radical&hide_border=true&background=0d0d18&ring=00f5ff&fire=ff2bd6&currStreakLabel=00f5ff&sideLabels=c8c8e6&dates=c8c8e6&border=00f5ff" alt="GitHub streak stats" />
 
 </div>
 
-## Selected Work
+> ⚠️ If the stat cards above ever appear blank, the shared public `github-readme-stats` instance is rate-limited — see **SETUP.md → "Make stats 100% reliable"** to deploy your own free instance in one click.
 
-I build and experiment with applications across web development, SaaS, automation, and AI.
+---
 
-Explore my repositories for source code, implementation details, and project updates.
+## 🛠️ Tech Stack
 
 <div align="center">
 
-  <a href="https://github.com/nikhilhonkalaskar-coder?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
-  </a>
+<!-- Neon skill icons (auto-arranged) -->
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,java,php,python,docker,git,github&theme=dark&perline=10" alt="Core skills" />
+
+<br/><br/>
+
+<!-- Neon for-the-badge language/tool badges -->
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />&nbsp;
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />&nbsp;
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />&nbsp;
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />&nbsp;
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /><br/>
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />&nbsp;
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />&nbsp;
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />&nbsp;
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />&nbsp;
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" /><br/>
+
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />&nbsp;
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />&nbsp;
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />&nbsp;
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />&nbsp;
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 
 </div>
 
-<!--
-  To feature specific projects, replace PROJECT_ONE and PROJECT_TWO below
-  with real public repository names after selecting the projects to highlight.
+---
 
-  <div align="center">
-    <a href="https://github.com/nikhilhonkalaskar-coder/PROJECT_ONE">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=PROJECT_ONE&theme=midnight-purple&hide_border=true" alt="Featured project one" />
-    </a>
-    <a href="https://github.com/nikhilhonkalaskar-coder/PROJECT_TWO">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=PROJECT_TWO&theme=midnight-purple&hide_border=true" alt="Featured project two" />
-    </a>
-  </div>
--->
-
-## GitHub Activity
+## 🚀 Featured Projects
 
 <div align="center">
 
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=nikhilhonkalaskar-coder&show_icons=true&hide_border=true&bg_color=0B0713&title_color=C4B5FD&icon_color=A78BFA&text_color=EDE9FE"
-    alt="GitHub account statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilhonkalaskar-coder&layout=compact&hide_border=true&bg_color=0B0713&title_color=C4B5FD&text_color=EDE9FE"
-    alt="Most used languages"
-  />
+<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Linker&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Whatsapp-Linker" />
+</a>
+&nbsp;
+<a href="https://github.com/nikhilhonkalaskar-coder/AR-niture" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=AR-niture&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="AR-niture" />
+</a>
+<br/>
+<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Community-Access&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Whatsapp-Community-Access" />
+</a>
+&nbsp;
+<a href="https://github.com/nikhilhonkalaskar-coder/screen_monitor" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=screen_monitor&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="screen_monitor" />
+</a>
+<br/>
+<a href="https://github.com/nikhilhonkalaskar-coder/salary-slip" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=salary-slip&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="salary-slip" />
+</a>
+&nbsp;
+<a href="https://github.com/nikhilhonkalaskar-coder/Attendance_Apple_IOS" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Attendance_Apple_IOS&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Attendance_Apple_IOS" />
+</a>
 
 </div>
 
-## Current Focus
+<details>
+<summary>📁 Quick rundown of each project</summary>
 
-- Building and refining full-stack applications
-- Exploring SaaS architecture and AI integrations
-- Improving software design and development practices
-- Learning through hands-on projects
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Whatsapp-Linker](https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker)** | Modern tool to generate WhatsApp Interakt links fast. | React · Vite · TypeScript · Tailwind |
+| **[AR-niture](https://github.com/nikhilhonkalaskar-coder/AR-niture)** | Augmented Reality furniture visualization — preview 3D furniture in real spaces. | PHP · JavaScript · Supabase · Docker · Render |
+| **[Whatsapp-Community-Access](https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access)** | Webhook payment verification + one-time tokens that grant access to a private community. | Node.js · Express |
+| **[screen_monitor](https://github.com/nikhilhonkalaskar-coder/screen_monitor)** | Real-time employee screen monitoring with a live dashboard. | Python · Flask |
+| **[salary-slip](https://github.com/nikhilhonkalaskar-coder/salary-slip)** | Dynamically generates professional employee salary slips. | Node.js |
+| **[Attendance_Apple_IOS](https://github.com/nikhilhonkalaskar-coder/Attendance_Apple_IOS)** | Flutter WebView wrapper that loads the TBI attendance portal on iOS. | Flutter · Dart |
 
-## Connect
+</details>
+
+---
+
+## 📫 Connect with Me
 
 <div align="center">
 
-  <a href="https://github.com/nikhilhonkalaskar-coder">
-    <img src="https://img.shields.io/badge/GitHub-18131F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<a href="https://github.com/nikhilhonkalaskar-coder" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-nikhilhonkalaskar--coder-00f5ff?style=for-the-badge&logo=github&logoColor=0d0d18" alt="GitHub" />
+</a>&nbsp;
+<a href="https://code-with-nikhil.netlify.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-code--with--nikhil-ff2bd6?style=for-the-badge&logo=netlify&logoColor=0d0d18" alt="Portfolio" />
+</a>&nbsp;
+<img src="https://img.shields.io/badge/Pune-India 🇮🇳-9D00FF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune, India" />
 
-  <p><sub>Open to learning, meaningful collaboration, and interesting development projects.</sub></p>
+</div>
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0B0713&height=3&section=footer"
-    width="100%"
-    alt=""
-  />
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=1500&pause=400&color=00F5FF&center=true&vCenter=true&repeat=true&width=420&height=30&lines=Thanks+for+stopping+by+%F0%9F%92%9C;Let%27s+build+something+neon+%E2%9A%A1" alt="Thanks" />
+
+<sub>Made with 💜 by <b>Nikhil Honkalaskar</b> · Animated dark-neon profile</sub>
 
 </div>
