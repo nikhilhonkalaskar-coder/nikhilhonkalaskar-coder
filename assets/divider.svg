@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 16" width="640" height="16" role="img" aria-label="divider"><defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+  <rect width="640" height="16" fill="#070710"/>
+  <line x1="40" y1="8" x2="600" y2="8" stroke="#1a1a2e" stroke-width="1"/>
+  <g filter="url(#glow)">
+    <circle cx="40" cy="8" r="3" fill="#00f5ff"/>
+    <circle cx="600" cy="8" r="3" fill="#ff2bd6"/>
+    <line x1="0" y1="8" x2="70" y2="8" stroke="#00f5ff" stroke-width="2.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="translate" values="-70,0; 640,0" dur="2.6s" repeatCount="indefinite"/>
+    </line>
+  </g>
+</svg>

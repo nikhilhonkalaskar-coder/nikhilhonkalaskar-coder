@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 240" width="940" height="240" role="img" aria-label="Nikhil Honkalaskar banner"><defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#14142a"/>
+      <stop offset="100%" stop-color="#07070d"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#ff2bd6"/>
+      <stop offset="100%" stop-color="#9d00ff"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="titleClip">
+      <text x="470" y="122" text-anchor="middle"
+        font-family="'Segoe UI', 'Inter', system-ui, Arial, sans-serif"
+        font-size="62" font-weight="900" letter-spacing="1">Nikhil Honkalaskar</text>
+    </clipPath>
+  </defs>
+  <rect width="940" height="240" fill="url(#bgGrad)"/>
+  <!-- grid haze -->
+  <g stroke="#1b1b33" stroke-width="1" opacity="0.35">
+    <path d="M0,60 H940 M0,120 H940 M0,180 H940 M120,0 V240 M300,0 V240 M470,0 V240 M640,0 V240 M820,0 V240"/>
+  </g>
+  <!-- floating particles -->
+  <g filter="url(#glow)">
+    <circle cx="90" cy="235" r="2.4" fill="#00f5ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="7s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="235" r="2.4" fill="#ff2bd6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="9s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="360" cy="235" r="2.4" fill="#00f5ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="8s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="235" r="2.4" fill="#9d00ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="10s" begin="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="10s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="680" cy="235" r="2.4" fill="#00ff9f">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="7.5s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="7.5s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="235" r="2.4" fill="#ff2bd6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="9s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="235" r="2.4" fill="#00f5ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="11s" begin="3.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="11s" begin="3.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="235" r="2.4" fill="#9d00ff">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-250" dur="12s" begin="4.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="12s" begin="4.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- scanline -->
+  <rect x="0" y="0" width="940" height="2.5" fill="#00f5ff" opacity="0.18">
+    <animateTransform attributeName="transform" type="translate" values="0,-2; 0,240" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <!-- title -->
+  <text x="470" y="122" text-anchor="middle" fill="url(#titleGrad)" filter="url(#glow)"
+    font-family="'Segoe UI', 'Inter', system-ui, Arial, sans-serif"
+    font-size="62" font-weight="900" letter-spacing="1">Nikhil Honkalaskar</text>
+  <!-- shine sweep clipped to title -->
+  <g clip-path="url(#titleClip)">
+    <rect x="-180" y="60" width="180" height="90" fill="url(#shineGrad)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 1120,0" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- animated underline -->
+  <line x1="250" y1="146" x2="690" y2="146" stroke="url(#titleGrad)" stroke-width="3" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="440" stroke-dashoffset="440">
+    <animate attributeName="stroke-dashoffset" from="440" to="0" dur="1.4s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0.55;1" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+  </line>
+  <!-- subtitle -->
+  <text x="470" y="182" text-anchor="middle" fill="#c8c8e6" opacity="0"
+    font-family="'Fira Code','JetBrains Mono',monospace" font-size="18" letter-spacing="2">
+    Full-Stack Developer · Java · PHP · Node.js · Python
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.2s" fill="freeze"/>
+  </text>
+  <!-- corner ticks -->
+  <g stroke="#00f5ff" stroke-width="2" filter="url(#glow)" opacity="0.8">
+    <path d="M14,14 H34 M14,14 V34"/>
+    <path d="M926,14 H906 M926,14 V34"/>
+    <path d="M14,226 H34 M14,226 V206"/>
+    <path d="M926,226 H906 M926,226 V206"/>
+  </g>
+</svg>

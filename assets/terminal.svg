@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="Animated terminal"><defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="100%" stop-color="#ff2bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="340" fill="#070710"/>
+  <!-- pulsing outer glow -->
+  <rect x="10" y="10" width="620" height="320" rx="14" fill="none" stroke="#00f5ff" stroke-width="2" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <!-- window body -->
+  <rect x="10" y="10" width="620" height="320" rx="14" fill="#0d0d18"/>
+  <rect x="10" y="10" width="620" height="320" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+  <!-- title bar -->
+  <path d="M10,24 a14,14 0 0 1 14,-14 H616 a14,14 0 0 1 14,14 V44 H10 Z" fill="#16162e"/>
+  <line x1="10" y1="44" x2="630" y2="44" stroke="#00f5ff" stroke-width="1" opacity="0.6"/>
+  <g filter="url(#glow)">
+    <circle cx="30" cy="27" r="5" fill="#ff2bd6"/>
+    <circle cx="48" cy="27" r="5" fill="#ffd23f"/>
+    <circle cx="66" cy="27" r="5" fill="#00f5ff"/>
+  </g>
+  <text x="320" y="32" text-anchor="middle" fill="#6b6b8c"
+    font-family="'Fira Code','JetBrains Mono',monospace" font-size="12">nikhil@dev: ~/portfolio — zsh</text>
+  <!-- typed lines -->
+  <g font-family="'Fira Code','JetBrains Mono',monospace" font-size="15" filter="url(#glow)">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.4s" fill="freeze"/>
+      <text x="28" y="70" fill="#ff2bd6" font-weight="700">$ </text>
+      <text x="46" y="70" fill="#00ff9f">whoami</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.0s" fill="freeze"/>
+      <text x="28" y="97" fill="#ff2bd6" font-weight="700">→ </text>
+      <text x="46" y="97" fill="#00f5ff">nikhil-honkalaskar</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.7s" fill="freeze"/>
+      <text x="28" y="124" fill="#ff2bd6" font-weight="700">$ </text>
+      <text x="46" y="124" fill="#00ff9f">cat role.txt</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.3s" fill="freeze"/>
+      <text x="28" y="151" fill="#ff2bd6" font-weight="700">→ </text>
+      <text x="46" y="151" fill="#00f5ff">Full-Stack Developer</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.0s" fill="freeze"/>
+      <text x="28" y="178" fill="#ff2bd6" font-weight="700">$ </text>
+      <text x="46" y="178" fill="#00ff9f">stack --list</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.6s" fill="freeze"/>
+      <text x="28" y="205" fill="#ff2bd6" font-weight="700">→ </text>
+      <text x="46" y="205" fill="#00f5ff">java · php · node.js · python</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.4s" fill="freeze"/>
+      <text x="28" y="232" fill="#ff2bd6" font-weight="700">$ </text>
+      <text x="46" y="232" fill="#00ff9f">ls ~/projects</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.0s" fill="freeze"/>
+      <text x="28" y="259" fill="#ff2bd6" font-weight="700">→ </text>
+      <text x="46" y="259" fill="#00f5ff">AR-niture · whatsapp-linker · screen_monitor</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.8s" fill="freeze"/>
+      <text x="28" y="286" fill="#ff2bd6" font-weight="700">$ </text>
+      <text x="46" y="286" fill="#00ff9f"></text>
+    </g>
+    <rect x="46" y="288" width="9" height="16" fill="#00f5ff" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.5;1" dur="1s" begin="5.8s" repeatCount="indefinite"/>
+    </rect>
+    <!-- moving scanline inside terminal -->
+    <rect x="10" y="44" width="620" height="2" fill="#00f5ff" opacity="0.12">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,284" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

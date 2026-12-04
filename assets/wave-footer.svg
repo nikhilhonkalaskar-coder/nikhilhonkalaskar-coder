@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 70" width="940" height="70" role="img" aria-label="wave footer"><defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+  <rect width="940" height="70" fill="#070710"/>
+  <path d="M0,40 Q98,8 196,40 T392,40 T588,40 T784,40 T980,40 T1176,40" fill="none" stroke="#00f5ff" stroke-width="3" stroke-linecap="round" filter="url(#glow)" opacity="1">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -196,0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,40 Q98,8 196,40 T392,40 T588,40 T784,40 T980,40 T1176,40" fill="none" stroke="#ff2bd6" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)" opacity="0.85">
+    <animateTransform attributeName="transform" type="translate" values="0,8; 196,8" dur="6.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,40 Q98,8 196,40 T392,40 T588,40 T784,40 T980,40 T1176,40" fill="none" stroke="#9d00ff" stroke-width="2" stroke-linecap="round" filter="url(#glow)" opacity="0.7">
+    <animateTransform attributeName="transform" type="translate" values="0,16; -196,16" dur="8s" repeatCount="indefinite"/>
+  </path>
+</svg>
