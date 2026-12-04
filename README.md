@@ -1,132 +1,236 @@
-<div align="center">
+\<div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0B0713&height=190&section=header&text=NIKHIL%20HONKALASKAR&fontSize=38&fontColor=F5F3FF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER&descSize=15&descColor=C4B5FD&descAlignY=66"
-    width="100%"
-    alt="Nikhil Honkalaskar — Full-Stack Developer"
-  />
+# 👋 Hi, I'm **Nikhil Honkalaskar**
 
-  <p>
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&height=35&lines=Designing+and+building+web+applications;Turning+ideas+into+reliable+software;Learning%2C+building%2C+and+improving+every+day"
-      alt="A short animated introduction"
-    />
-  </p>
+### `Full-Stack Developer` • `SaaS Builder` • `AI Enthusiast`
 
-  <p>
-    <a href="https://github.com/nikhilhonkalaskar-coder?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore%20Projects-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Explore projects" />
-    </a>
-    <a href="https://github.com/nikhilhonkalaskar-coder">
-      <img src="https://img.shields.io/badge/GitHub-Profile-211A2E?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
-    </a>
-  </p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+real-world+software+%F0%9F%9A%80;Java+%7C+PHP+%7C+Node.js+%7C+Python;Creating+SaaS+products+for+growing+businesses;Learning+Spring+Boot+%7C+DSA+%7C+System+Design;Build.+Learn.+Ship.+%F0%9F%94%A5](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2800\&pause=900\&color=00F7FF\&center=true\&vCenter=true\&width=650\&lines=Building+real-world+software+%F0%9F%9A%80;Java+%7C+PHP+%7C+Node.js+%7C+Python;Creating+SaaS+products+for+growing+businesses;Learning+Spring+Boot+%7C+DSA+%7C+System+Design;Build.+Learn.+Ship.+%F0%9F%94%A5)" alt="Typing animation" />
 
-</div>
+\<br>
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder](https://github.com/nikhilhonkalaskar-coder)"> \<img src="[https://komarev.com/ghpvc/?username=nikhilhonkalaskar-coder&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=nikhilhonkalaskar-coder\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile views"/> \</a>
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder?tab=followers](https://github.com/nikhilhonkalaskar-coder?tab=followers)"> \<img src="[https://img.shields.io/github/followers/nikhilhonkalaskar-coder?style=for-the-badge&logo=github&label=FOLLOWERS](https://img.shields.io/github/followers/nikhilhonkalaskar-coder?style=for-the-badge\&logo=github\&label=FOLLOWERS)" alt="GitHub followers"/> \</a>
+
+\</div>
 
 ---
 
-## About
+## 🧑‍💻 About Me
 
-I'm **Nikhil Honkalaskar**, a developer focused on building practical web applications and exploring modern software technologies.
+```text
+┌──────────────────────────────────────────────────────────┐
+│                                                          │
+│  👨‍💻 Developer                                            │
+│  🚀 SaaS Builder                                         │
+│  🤖 AI Enthusiast                                        │
+│  ☕ Java & Backend Development                            │
+│  🌐 Full-Stack Web Development                           │
+│                                                          │
+│  I build practical software, SaaS products,              │
+│  automation tools and real-world web applications.      │
+│                                                          │
+└──────────────────────────────────────────────────────────┘
+```
 
-I enjoy taking an idea from concept to implementation — understanding the problem, choosing the right tools, writing maintainable code, and continuously improving the result.
+I'm a developer focused on building **useful, scalable and practical software**.
 
-- **Interests:** Full-stack development, SaaS products, AI-powered applications
-- **Languages:** Java, PHP, Python, JavaScript
-- **Approach:** Practical problem-solving, continuous learning, and thoughtful development
+I enjoy working across the stack — from backend systems and databases to modern web interfaces and SaaS products.
 
-## Technology
+Currently focused on:
 
-<div align="center">
+- ☕ Java & Spring Boot
+- 🐘 PHP & backend development
+- 🟢 Node.js
+- 🐍 Python
+- 🌐 JavaScript / TypeScript
+- 🤖 AI-powered applications
+- ☁️ SaaS architecture
+- 🧠 DSA & System Design
 
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Languages</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=java,php,python,js&theme=dark" alt="Java, PHP, Python, JavaScript" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Web & Backend</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,html,css&theme=dark" alt="Node.js, Express, HTML, CSS" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <strong>Developer Tools & Databases</strong><br/><br/>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" alt="Git, GitHub, VS Code, MySQL" />
-      </td>
-    </tr>
-  </table>
+---
 
-</div>
+# ⚡ Tech Stack
 
-## Selected Work
+\<div align="center">
 
-I build and experiment with applications across web development, SaaS, automation, and AI.
+### Languages
 
-Explore my repositories for source code, implementation details, and project updates.
+\<img src="[https://skillicons.dev/icons?i=java,php,python,javascript,typescript,html,css](https://skillicons.dev/icons?i=java,php,python,javascript,typescript,html,css)" />
 
-<div align="center">
+### Frameworks & Runtime
 
-  <a href="https://github.com/nikhilhonkalaskar-coder?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
-  </a>
+\<img src="[https://skillicons.dev/icons?i=spring,nodejs,react,express,flask,flutter](https://skillicons.dev/icons?i=spring,nodejs,react,express,flask,flutter)" />
 
-</div>
+### Database & Tools
 
-<!--
-  To feature specific projects, replace PROJECT_ONE and PROJECT_TWO below
-  with real public repository names after selecting the projects to highlight.
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,supabase,docker,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,supabase,docker,git,github,vscode)" />
 
-  <div align="center">
-    <a href="https://github.com/nikhilhonkalaskar-coder/PROJECT_ONE">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=PROJECT_ONE&theme=midnight-purple&hide_border=true" alt="Featured project one" />
-    </a>
-    <a href="https://github.com/nikhilhonkalaskar-coder/PROJECT_TWO">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=PROJECT_TWO&theme=midnight-purple&hide_border=true" alt="Featured project two" />
-    </a>
-  </div>
--->
+\</div>
 
-## GitHub Activity
+---
 
-<div align="center">
+# 🚀 Currently Building
 
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=nikhilhonkalaskar-coder&show_icons=true&hide_border=true&bg_color=0B0713&title_color=C4B5FD&icon_color=A78BFA&text_color=EDE9FE"
-    alt="GitHub account statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilhonkalaskar-coder&layout=compact&hide_border=true&bg_color=0B0713&title_color=C4B5FD&text_color=EDE9FE"
-    alt="Most used languages"
-  />
+\<table> \<tr> \<td width="50%">
 
-</div>
+### 🌐 GEO Technology
 
-## Current Focus
+**Business Software for Growing Companies**
 
-- Building and refining full-stack applications
-- Exploring SaaS architecture and AI integrations
-- Improving software design and development practices
-- Learning through hands-on projects
+A SaaS ecosystem focused on building practical business software.
 
-## Connect
+**Products**
 
-<div align="center">
+- 🧾 Geo Invoice
+- 👥 Geo Attend
+- 💼 Geo Hire
+- 🎯 Geo Lead
 
-  <a href="https://github.com/nikhilhonkalaskar-coder">
-    <img src="https://img.shields.io/badge/GitHub-18131F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+\</td>
 
-  <p><sub>Open to learning, meaningful collaboration, and interesting development projects.</sub></p>
+\<td width="50%">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0B0713&height=3&section=footer"
-    width="100%"
-    alt=""
-  />
+### 🧑‍💼 TBI Attend
 
-</div>
+Employee attendance and workforce management platform.
+
+Working with:
+
+- Employee attendance
+- Clock in / clock out
+- Salary processing
+- Overtime
+- Reports
+- Workforce management
+
+\</td> \</tr>
+
+\<tr> \<td width="50%">
+
+### 🤖 AI Data Analyst
+
+Exploring AI-powered data analysis and automation.
+
+\</td>
+
+\<td width="50%">
+
+### ☕ Java Development
+
+Currently improving:
+
+- Spring Boot
+- REST APIs
+- DSA
+- System Design
+- Backend Architecture
+
+\</td> \</tr> \</table>
+
+---
+
+# 🔥 Featured Projects
+
+\<div align="center">
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder/screen_monitor](https://github.com/nikhilhonkalaskar-coder/screen_monitor)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=screen_monitor&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder\&repo=screen_monitor\&theme=tokyonight\&hide_border=true)" />
+\</a>
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker](https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Linker&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder\&repo=Whatsapp-Linker\&theme=tokyonight\&hide_border=true)" />
+\</a>
+
+\</div>
+
+\<div align="center">
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access](https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Community-Access&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder\&repo=Whatsapp-Community-Access\&theme=tokyonight\&hide_border=true)" /> \</a>
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder/AR-niture](https://github.com/nikhilhonkalaskar-coder/AR-niture)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=AR-niture&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder\&repo=AR-niture\&theme=tokyonight\&hide_border=true)" /> \</a>
+
+\</div>
+
+---
+
+# 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=nikhilhonkalaskar-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=nikhilhonkalaskar-coder\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" />
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilhonkalaskar-coder&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilhonkalaskar-coder\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+
+\</div>
+
+---
+
+# 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/nikhilhonkalaskar-coder/nikhilhonkalaskar-coder/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nikhilhonkalaskar-coder/nikhilhonkalaskar-coder/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+
+\</div>
+
+---
+
+# 🧠 Currently Learning
+
+```text
+Java
+  └── Spring Boot
+       ├── REST APIs
+       ├── Security
+       ├── JPA / Hibernate
+       └── Microservices
+
+Computer Science
+  ├── Data Structures & Algorithms
+  ├── System Design
+  ├── Database Design
+  └── Software Architecture
+
+AI
+  ├── AI APIs
+  ├── AI-powered applications
+  └── Automation
+```
+
+---
+
+# 🎯 My Development Philosophy
+
+\<div align="center">
+
+### `BUILD → LEARN → IMPROVE → SHIP`
+
+> Don't just learn technology.
+> **Build something useful with it.**
+
+\</div>
+
+---
+
+# 🌐 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/nikhilhonkalaskar-coder](https://github.com/nikhilhonkalaskar-coder)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<a href="[https://code-with-nikhil.netlify.app/](https://code-with-nikhil.netlify.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.instagram.com/niku_2654/](https://www.instagram.com/niku_2654/)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00c6ff,100:0072ff\&height=120\&section=footer)" />
+
+\</div>
