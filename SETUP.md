@@ -26,8 +26,15 @@ download/
     ├── divider.svg                 ← traveling neon dash
     ├── follow-cta.svg              ← pulsing "★ Follow for more builds" button
     ├── wave-footer.svg             ← scrolling neon waves
-    └── coding.gif                  ← (bonus) raster terminal GIF — a swap target if you prefer GIFs
+    ├── coding.gif                  ← (bonus) raster terminal GIF — a swap target if you prefer GIFs
+    └── projects/                   ← 6 project preview images (dark-neon concept mockups, one per repo)
 ```
+
+> The 6 project preview images in `assets/projects/` are **AI-generated concept
+> mockups** styled to the dark-neon theme — they represent each project's
+> purpose, not actual screenshots. Swap any for a real screenshot using the
+> **same filename** (e.g. `assets/projects/ar-niture.png`) and it drops in
+> automatically.
 
 The README pulls your **real** GitHub data (repos, languages, streak, views)
 automatically. Only your bio/projects text is hard-coded — tailored to your
