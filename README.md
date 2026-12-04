@@ -134,12 +134,44 @@ Right now I'm building production features at **Tushar Bhumkar Institute Pvt Ltd
 
 <div align="center">
 
-<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Linker&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Whatsapp-Linker" /></a>&nbsp;
-<a href="https://github.com/nikhilhonkalaskar-coder/AR-niture"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=AR-niture&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="AR-niture" /></a>&nbsp;
-<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Whatsapp-Community-Access&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Whatsapp-Community-Access" /></a>&nbsp;
-<a href="https://github.com/nikhilhonkalaskar-coder/screen_monitor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=screen_monitor&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="screen_monitor" /></a>&nbsp;
-<a href="https://github.com/nikhilhonkalaskar-coder/salary-slip"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=salary-slip&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="salary-slip" /></a>&nbsp;
-<a href="https://github.com/nikhilhonkalaskar-coder/Attendance_Apple_IOS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilhonkalaskar-coder&repo=Attendance_Apple_IOS&theme=radical&hide_border=true&bg_color=0d0d18&title_color=00f5ff&icon_color=ff2bd6&text_color=c8c8e6" alt="Attendance_Apple_IOS" /></a>
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Linker"><img src="assets/projects/whatsapp-linker.png" width="360" alt="Whatsapp-Linker preview" /></a>
+<br/><b>Whatsapp-Linker</b><br/>
+<sub>Generate WhatsApp Interakt links, fast.</sub>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/nikhilhonkalaskar-coder/AR-niture"><img src="assets/projects/ar-niture.png" width="360" alt="AR-niture preview" /></a>
+<br/><b>AR-niture</b><br/>
+<sub>AR furniture visualization in real spaces.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<a href="https://github.com/nikhilhonkalaskar-coder/Whatsapp-Community-Access"><img src="assets/projects/whatsapp-community-access.png" width="360" alt="Whatsapp-Community-Access preview" /></a>
+<br/><b>Whatsapp-Community-Access</b><br/>
+<sub>Webhook-verified payment → community access.</sub>
+</td>
+<td align="center" valign="top">
+<a href="https://github.com/nikhilhonkalaskar-coder/screen_monitor"><img src="assets/projects/screen-monitor.png" width="360" alt="screen_monitor preview" /></a>
+<br/><b>screen_monitor</b><br/>
+<sub>Real-time employee screen monitoring dashboard.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<a href="https://github.com/nikhilhonkalaskar-coder/salary-slip"><img src="assets/projects/salary-slip.png" width="360" alt="salary-slip preview" /></a>
+<br/><b>salary-slip</b><br/>
+<sub>Dynamic professional salary-slip generator.</sub>
+</td>
+<td align="center" valign="top">
+<a href="https://github.com/nikhilhonkalaskar-coder/Attendance_Apple_IOS"><img src="assets/projects/attendance-apple-ios.png" width="360" alt="Attendance_Apple_IOS preview" /></a>
+<br/><b>Attendance_Apple_IOS</b><br/>
+<sub>iOS attendance app via Flutter WebView.</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
